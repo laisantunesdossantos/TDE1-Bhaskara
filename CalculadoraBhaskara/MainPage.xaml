@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculadoraBhaskara.MainPage">
+
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="Calculadora de Bhaskara" FontSize="Large"/>
+
+        <Label Text="Coeficiente A:"/>
+        <Entry x:Name="txCoefA" Keyboard="Numeric"/>
+
+        <Label Text="Coeficiente B:"/>
+        <Entry x:Name="txCoefB" Keyboard="Numeric"/>
+
+        <Label Text="Coeficiente C:"/>
+        <Entry x:Name="txCoefC" Keyboard="Numeric"/>
+
+        <Button x:Name="btCalcular" Text="Calcular Raízes" Clicked="btCalcular_Clicked"/>
+
+        <Label Text="Delta:"/>
+        <Entry x:Name="txDelta" IsEnabled="False"/>
+
+        <Label Text="Raiz X1:"/>
+        <Entry x:Name="txRaizX1" IsEnabled="False"/>
+
+        <Label Text="Raiz X2:"/>
+        <Entry x:Name="txRaizX2" IsEnabled="False"/>
+
+        <Label x:Name="lbMensagem" Text=""/>
+
+    </VerticalStackLayout>
+</ContentPage>
